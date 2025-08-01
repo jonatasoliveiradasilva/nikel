@@ -1,0 +1,104 @@
+#login {
+    background: linear-gradient(120deg, #4C79D3 45%, #FFFFFF 45%) no-repeat fixed;
+}
+
+#app {
+    background: linear-gradient(120deg, #FFFFFF 45%, #4C79D3 45%) no-repeat fixed;
+}
+
+header {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #BEBCBC;
+    padding: 5px;
+}
+
+.color-primary {
+    color: #4E0070;
+}
+
+.color-secondary {
+    color: #4C79D3;
+}
+
+.icon-detail {
+    font-size: 50px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.text-login {
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.coins {
+    bottom: 100px;
+    position: absolute;
+}
+
+.button-login {
+    background-color: #4E0070;
+    border-radius: 10px;
+    color: #FFFFFF;
+    margin: 0 25%;
+    width: 50%;
+}
+
+.button-default {
+    background-color: #4E0070;
+    border-radius: 10px;
+    color: #FFFFFF;
+}
+
+.button-cancel {
+    border-radius: 10px;
+}
+
+.button-float {
+    background-color: #4E0070;
+    border: 2px solid #4E0070;
+    border-radius: 100%;
+    bottom: 1rem;
+    color: #FFFFFF;
+    font-size: 35px;
+    height: 60px;
+    padding: 0 !important;
+    position: fixed;
+    right: 2rem;
+    width: 60px;
+}
+
+.button-float:hover {
+    background-color: #FFFFFF;
+    border: 2px solid #4C79D3;
+    color: #4C79D3;
+}
+
+.button-login:hover, .button-default:hover {
+    background-color: #4C79D3;
+    color: #FFFFFF;
+}
+
+.link-default {
+    color: #4E0070;
+    cursor: pointer;
+}
+
+.link-default:hover {
+    color: #4C79D3;
+}
+
+.info {
+    background-color: #FFFFFF;
+    border-radius: 20px 20px 0 0;
+    padding: 20px 0px 0px 0px;
+}
+
+.logout {
+    min-width: 5rem !important;
+}
+
+.menu {
+    margin-right: 20px;
+}
